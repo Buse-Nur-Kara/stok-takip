@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Stok Takip</title><link rel="stylesheet" href="stil.css"></head>
+<body><main>
+<header><div><h1>Stok Takip</h1><p>Küçük işletmeler için stok giriş, çıkış ve kritik seviye takibi</p></div>
+<div><button id="indir">CSV indir</button> <button id="urunAc" class="ana">Ürün ekle</button></div></header>
+<div class="kartlar">
+<div class="kart"><span>Ürün çeşidi</span><strong id="cesit"></strong></div>
+<div class="kart"><span>Stok değeri</span><strong id="deger"></strong></div>
+<div class="kart"><span>Sipariş gereken</span><strong id="uyari"></strong></div></div>
+<section>
+<div class="filtre"><input id="ara" type="search" placeholder="Ürün veya kategori ara" aria-label="Ürün veya kategori ara">
+<label><input id="sadeceUyari" type="checkbox"> Yalnızca kritik ve tükenen</label></div>
+<div class="kaydir"><table><thead><tr><th>Ürün</th><th class="sayi">Miktar</th><th class="sayi">Kritik</th><th class="sayi">Fiyat</th><th>Durum</th><th>İşlem</th></tr></thead>
+<tbody id="urunler"></tbody></table></div><p id="bos" hidden>Eşleşen ürün yok.</p></section>
+<section><h2>Son hareketler</h2><ul id="hareketler"></ul></section>
+</main>
+<dialog id="urunPencere" aria-labelledby="urunBaslik"><form id="urunForm"><h2 id="urunBaslik">Yeni ürün</h2>
+<label>Ürün adı<input name="ad" required maxlength="80"></label>
+<label>Kategori<input name="kategori" maxlength="40"></label>
+<label>Fiyat (TL)<input name="fiyat" type="number" min="0" step="0.01" required></label>
+<label>Başlangıç miktarı<input name="miktar" type="number" min="0" step="1" value="0" required></label>
+<label>Kritik seviye<input name="kritik" type="number" min="0" step="1" value="5" required></label>
+<p class="hata" id="urunHata" role="alert"></p>
+<div class="dugmeler"><button type="button" data-kapat>Vazgeç</button><button class="ana">Kaydet</button></div></form></dialog>
+<dialog id="hareketPencere" aria-labelledby="hareketBaslik"><form id="hareketForm"><h2 id="hareketBaslik"></h2>
+<label>Miktar<input name="miktar" type="number" min="1" step="1" required></label>
+<label>Açıklama (isteğe bağlı)<input name="aciklama" maxlength="80"></label>
+<p class="hata" id="hareketHata" role="alert"></p>
+<div class="dugmeler"><button type="button" data-kapat>Vazgeç</button><button class="ana">Kaydet</button></div></form></dialog>
+<script type="module" src="uygulama.js"></script></body></html>

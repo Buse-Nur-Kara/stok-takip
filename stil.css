@@ -1,0 +1,24 @@
+:root { color-scheme: light dark; --zemin: light-dark(#f4f6f5, #121514); --yuzey: light-dark(#fff, #1c201e); --yazi: light-dark(#17201c, #eef2f0);
+  --soluk: light-dark(#5b6962, #9daaa4); --cizgi: light-dark(#dfe6e2, #333a37); --ana: light-dark(#0b6b4f, #4cc79b); --anaYazi: light-dark(#fff, #0c1a14) }
+* { box-sizing: border-box }
+body { margin: 0; background: var(--zemin); color: var(--yazi); font: 15px/1.5 system-ui, sans-serif }
+main { max-width: 1000px; margin: auto; padding: 28px 20px }
+header { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center; margin-bottom: 20px }
+h1, h2, header p { margin: 0 } h2 { font-size: 17px } header p, .kart span, small { color: var(--soluk) }
+.kartlar { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; margin-bottom: 14px }
+.kart, section { background: var(--yuzey); border-radius: 10px; padding: 16px } section { margin-bottom: 14px }
+.kart span { display: block } .kart strong { font-size: 24px }
+button, input { font: inherit; color: inherit; border: 1px solid var(--cizgi); border-radius: 8px; padding: 8px 12px; background: var(--yuzey) }
+button { cursor: pointer } button:hover { border-color: var(--ana) } :focus-visible { outline: 2px solid var(--ana); outline-offset: 2px }
+.ana { background: var(--ana); color: var(--anaYazi); border-color: var(--ana) } .kucuk { width: 32px; padding: 4px 0; margin-right: 4px; font-weight: 600 }
+.filtre { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-bottom: 10px } .filtre [type=search] { flex: 1 1 220px }
+.kaydir { overflow-x: auto } table { width: 100%; border-collapse: collapse } th { color: var(--soluk); font-weight: 500; text-align: left }
+th, td { padding: 10px 5px; border-bottom: 1px solid var(--cizgi); white-space: nowrap } .sayi { text-align: right; font-variant-numeric: tabular-nums }
+small { display: block } .rozet { padding: 3px 9px; border-radius: 6px; font-size: 13px; font-weight: 600 }
+.yeterli { background: light-dark(#e0f2e9, #173a2b); color: light-dark(#0b5a3f, #8fe0bd) }
+.kritik { background: light-dark(#fdf0d0, #43340f); color: light-dark(#7a5200, #f5cf7a) }
+.tukendi { background: light-dark(#fbe1df, #4a1f1d); color: light-dark(#9b201a, #f5aaa5) }
+ul { list-style: none; margin: 8px 0 0; padding: 0 } li { padding: 8px 0; border-bottom: 1px solid var(--cizgi) } li:last-child { border: 0 }
+dialog { border: 0; border-radius: 12px; padding: 22px; width: min(400px, 92vw); background: var(--yuzey); color: var(--yazi) } dialog::backdrop { background: #0008 }
+form { display: grid; gap: 12px } form label { display: grid; gap: 4px } .dugmeler { display: flex; justify-content: end; gap: 8px }
+.hata { color: light-dark(#b3261e, #f5aaa5); margin: 0 } .hata:empty { display: none }
