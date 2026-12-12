@@ -21,10 +21,5 @@ Ardından tarayıcıda `http://localhost:8000` adresini aç. Testler için: `npm
 
 Veriler yalnızca kullanılan tarayıcıda (`localStorage`) saklanır. İlk açılışta örnek ürünler gelir.
 
-## Yapay zekâ destekli geliştirme
-Bu proje, yapay zekânın iş problemlerini hızla çalışan çözümlere dönüştürmede nasıl kullanılabileceğini gösteren bir uygulamadır.
-
-- **İş problemi:** Küçük bir işletmenin stok sürecini dijitalleştirmek.
-- **Araç:** Kod, testler ve dokümantasyon **Claude Code** ile üretildi.
-- **Doğrulama:** Stoktan fazla çıkış, hatalı miktar ve yinelenen ürün gibi iş kuralları otomatik testlerle kontrol edilir.
-- **Bağlam:** Yönetim Bilişim Sistemleri eğitimi kapsamında hazırlanan portföy çalışması.
+## Proje hakkında
+Yönetim Bilişim Sistemleri eğitimi kapsamında hazırlanan portföy çalışması.
